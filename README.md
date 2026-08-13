@@ -55,6 +55,7 @@ Overall, the descriptive statistics show that the dataset contains moderate purc
 - IQR: 1167.96
 - Lower Limit: -1341.41
 - Upper Limit: 3330.41
+
 Any transaction above **$3,330.41** was considered an outlier.
 ## Skills Demonstrated 
 - Exploratory Data Analysis (EDA)
