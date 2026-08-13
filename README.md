@@ -65,3 +65,16 @@ Any transaction above **$3,330.41** was considered an outlier.
 - Trend identification
 - Outlier detection
 - Excel analytics
+## Project Screenshot
+![Exploratory Data Analysis](./Exploratory_data_analysis.jpg)
+## Project Files
+![Download the Excel Workbook](./EDA_project.xlsx)
+## Conclusion
+
+This Exploratory Data Analysis (EDA) project successfully transformed a cleaned e-commerce dataset into meaningful business insights using Microsoft Excel. Through descriptive statistics, PivotTable analysis, trend identification, and outlier detection, the project highlighted key revenue drivers, customer acquisition channels, payment preferences, and transaction patterns.
+
+The analysis demonstrated how data exploration can support business decision-making by revealing customer behavior and sales performance trends. Completing this project strengthened my practical skills in data analysis, statistical interpretation, Excel-based reporting, and data storytelling as part of my Decode Labs Data Analytics Internship journey.
+
+## Author 
+**Jane Ibeh**
+Data Analytics Intern – Decode Labs
