@@ -68,7 +68,8 @@ Any transaction above **$3,330.41** was considered an outlier.
 ## Project Screenshot
 ![Exploratory Data Analysis](./Exploratory_data_analysis.jpg)
 ## Project Files
-![Download the Excel Workbook](./EDA_project.xlsx)
+[Download the Excel Workbook](./EDA_project.xlsx)
+
 ## Conclusion
 
 This Exploratory Data Analysis (EDA) project successfully transformed a cleaned e-commerce dataset into meaningful business insights using Microsoft Excel. Through descriptive statistics, PivotTable analysis, trend identification, and outlier detection, the project highlighted key revenue drivers, customer acquisition channels, payment preferences, and transaction patterns.
